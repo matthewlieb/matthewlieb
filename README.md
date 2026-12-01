@@ -1,111 +1,37 @@
 # Matthew Lieb
 
-**AI Engineer | LLM & Machine Learning Systems | Systems Engineer at Northrop Grumman**
+AI engineer in Austin, TX. I build agent systems that do real engineering work: drive CAD, run simulations, read documents and ship ads.
 
-Building practical AI and analytics tools that scale. Currently finishing my Master's in Data Science at Georgia Tech while developing LLM applications, RAG systems, and ML-enabled tooling.
+I lead AI and software at [Subcritical Systems](https://subcritical.com), a nuclear energy startup. Before that I spent three years as a systems engineer on the Sentinel ICBM program at Northrop Grumman. M.S. Data Science and Analytics, Georgia Tech. B.S. Lehigh.
 
----
+## What I'm building
 
-## About
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Brainforest](https://www.brain-forest.ai)** | Turns a brand's website into a batch of finished, on-brand ads for Meta and TikTok, pushes them to the brand's ad account paused, and reads the results back. Live product. | Next.js, Python agent pipeline, Claude, Supabase, Railway |
+| **[fusion360-agent](https://github.com/matthewlieb/fusion360-agent)** | Natural language to real Fusion 360 CAD through MCP. Retrieval grounds the specifics, deterministic skills build the geometry, and the agent returns a native drawing and a procurement draft. | Claude Agent SDK, MCP, Agent Skills, Chroma, FastAPI, React |
+| **[nx-agent](https://github.com/matthewlieb/nx-agent)** | The Siemens NX counterpart. Takes text, sketches or photos. A separate read-only QA agent re-measures every build against the design intent and forces up to three repairs. | Deep Agents (LangGraph), MCP, FastAPI, React |
+| **[Stackd](https://stackdrewards.netlify.app)** | iOS app that tracks credit card benefits from linked bank transactions. A discoverer agent proposes catalog changes, an independent validator checks them, and a human approves. | SwiftUI, Supabase, Claude, Firecrawl, Teller, RevenueCat |
+| **[TempoTrove](https://tempotrove.com)** | Music discovery agent that researches your Spotify library and the web, then builds playlists with approval gates before it writes. | Deep Agents, FastAPI, Next.js, pgvector, LangSmith |
+| **[Waypoint](https://github.com/matthewlieb/waypoint)** | Self-hosted personal finance dashboard. Connect banks through Plaid, then track net worth, budget and goals. One deploy per person, bank tokens encrypted at rest. | Python, Plaid, Chart.js, Railway |
+| **ResearchVault** | Private research assistant for a historian. Claude Vision screened 1,038 archival newspaper pages for about $9, then cited Q&A and research memos run over the saved articles. | Claude, Voyage embeddings, ChromaDB, Streamlit |
 
-I am a Systems Engineer at Northrop Grumman and a Master's student in Data Science, graduating in May 2026. I am actively transitioning into AI and machine learning roles focused on applied ML, LLM applications, and data-driven systems.
+## At work
 
-I have spent the past several years working on complex, high-reliability programs, including the Sentinel ICBM, the Constellation-class frigate, and the Antarctic Research Vessel. My work sits at the intersection of systems engineering, software, and data, with an increasing focus on building practical AI and analytics tools that scale.
+- **ATLAS:** a multi-agent system on Deep Agents that turns requirements and test plans into checks for hardware teams.
+- **Simulation automation:** automated CST Studio runs that optimize resonator geometry, and a Poisson Superfish solver exposed over MCP for agent-driven magnet design.
+- **Earlier, at Northrop Grumman:** LLM and RAG tools that won an internal hackathon, plus requirements and MBSE on Sentinel.
 
-Recently, my work has included building LLM and RAG ingestion pipelines, automating workflows with Python and SQL, and developing internal tools used across teams. I enjoy problems where engineering rigor, data, and real-world constraints all matter.
+## Also
 
-**I am looking for AI, ML, or applied data science roles where I can build real systems and continue growing as an engineer.**
+- **Brightwater Academy:** an 8-bit school where about 30 characters are independent agents on Claude, OpenAI and local models, each with memory, a schedule and a spend cap.
+- **RideScout:** compares Uber, Lyft and robotaxi prices in Austin. Claude reads screenshots of the real quotes and recalibrates the fare model.
+- **[Philly Sports Daily](https://phillysportdaily.com):** sports news aggregator with automated short-form video publishing.
 
----
+## How I work
 
-## 🔗 Connect
+Python, TypeScript and Swift. Claude Agent SDK, Deep Agents and LangGraph, MCP, RAG and evals. I come from mechanical and systems engineering, so I care about requirements, verification and what happens when the model is wrong: deterministic skills for the hard math, independent checkers, and a human gate before anything irreversible.
 
-- **Portfolio**: [matthewlieb.github.io](https://matthewlieb.github.io)
-- **LinkedIn**: [linkedin.com/in/matthew-lieb](https://www.linkedin.com/in/matthew-lieb)
-- **Email**: matt.lieb@hotmail.com
-- **Location**: Salt Lake City, UT | **Clearance**: Secret/SAP
+## Contact
 
----
-
-## 💼 Experience
-
-**Systems Engineer** | Northrop Grumman | May 2023 - Present  
-Built and deployed LLM/RAG tools (hackathon winner), designed ingestion pipelines for technical documents, authored AI/ML resource guides, automated workflows with Python/SQL/VBA, served as digital engineering integrator on Sentinel ICBM program.
-
-**Mechanical Engineer** | Gibbs & Cox, A Leidos Company | March 2022 - May 2023  
-Developed internal tools using Python/Tkinter/SQL, built reinforcement learning algorithm (top 10 in Leidos AI Palooza), designed P&ID diagrams for Navy vessels.
-
-**Junior Mechanical Engineer** | BMT | June 2021 - January 2022  
-Created relational databases for maritime systems, developed genetic algorithms for electrical optimization, produced 2D/3D CAD models.
-
----
-
-## 🎓 Education
-
-- **M.S. Data Science & Analytics** | Georgia Institute of Technology | Expected May 2026
-- **B.S. Mechanical Engineering & Sustainability, Honors** | Lehigh University | May 2021
-
----
-
-## 📁 Projects
-
-### AI & Machine Learning
-- **[PDF to Chat](https://github.com/matthewlieb/pdf-to-chat)** - RAG system using LangChain, vector embeddings, and transformers for intelligent document Q&A
-- **[Explain To Me AI](https://github.com/matthewlieb/explain-to-me)** - AI-powered application that explains topics and generates trivia questions using NLP
-- **[Best Defensive Catcher](https://github.com/matthewlieb/best-defensive-catcher)** - ML model predicting best MLB defensive catchers with 85% accuracy using scikit-learn
-
-### Web Applications
-- **[Philly Sports News](https://github.com/matthewlieb/philly-sports-news)** - Content aggregator web app for Philadelphia sports news using Flask and BeautifulSoup
-- **[TruthSight Landing Page](https://github.com/matthewlieb/truthsight-landing-page)** - TypeScript-based landing page with modern responsive design
-- **[Pub Pickup](https://github.com/matthewlieb/pub-pickup)** - Python application for managing pub pickup orders and logistics
-
-### Desktop & Mac Apps
-- **[SpotifiMessage](https://github.com/matthewlieb/spotify-imessage)** - Mac app that extracts Spotify links from iMessage and creates playlists in one flow. Electron, React, Flask, Spotify API. [Download](https://matthewlieb.github.io/spotify-imessage)
-
-### Coding Practice
-- **[E-LEET](https://github.com/matthewlieb/E-LEET)** - Solutions to various LeetCode challenges written in Python
-
-### Database & Utilities
-- **[Movie Database](https://github.com/matthewlieb/movie-db)** - CRUD movie database application with Python and SQLite
-- **[Delete Duplicates](https://github.com/matthewlieb/delete-duplicates)** - Python tkinter application to find and delete duplicate files
-
-### Portfolio & Web Development
-- **[Portfolio Website](https://github.com/matthewlieb/matthewlieb.github.io)** - Modern portfolio with MIT Tech Review design, 99 Lighthouse score | [Live Site](https://matthewlieb.github.io)
-- **[2022 Portfolio](https://github.com/matthewlieb/2022-portfolio)** - Static web portfolio showcasing 2022 projects
-
----
-
-## 🛠️ Tech Stack
-
-**AI & Data Science**: `Python` `R` `SQL` `Pandas` `NumPy` `scikit-learn` `TensorFlow` `Hugging Face` `LLMs` `RAG` `LangChain` `OpenAI API` `Streamlit` `Flask` `FastAPI` `NLP` `Transformers`
-
-**Languages & Web**: `Python` `JavaScript` `TypeScript` `Swift` `HTML` `CSS` `SQL` `R`
-
-**Infrastructure**: `Docker` `Heroku` `Postgres` `Jupyter` `Git` `VSCode` `Cameo` `DOORS` `Jira`
-
-**Engineering**: `AutoCAD` `SOLIDWORKS` `ANSYS` `MBSE` `SysML`
-
----
-
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=matthewlieb&show_icons=true&theme=default&hide_title=true&hide=prs)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=matthewlieb&layout=compact&theme=default&hide=html,css)
-
----
-
-## 🏆 Achievements
-
-- 🏅 **Quickdraw** - GitHub Achievement
-- 🦈 **Pull Shark** - GitHub Achievement  
-- 🥇 **Top 10 Finish** - Leidos AI Palooza (Reinforcement Learning)
-- 🏆 **Hackathon Winner** - Northrop Grumman Internal Hackathon (LLM/RAG Tools)
-
----
-
-**View all repositories**: [github.com/matthewlieb?tab=repositories](https://github.com/matthewlieb?tab=repositories)
-
----
-
-*Last updated: February 2026*
+[Portfolio](https://matthewlieb.github.io) · [LinkedIn](https://linkedin.com/in/matthew-lieb) · matt.lieb@hotmail.com
