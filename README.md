@@ -18,8 +18,9 @@ I lead AI and software at [Subcritical Systems](https://subcritical.com), a nucl
 
 ## At work
 
-- **ATLAS:** a multi-agent system on Deep Agents that turns requirements and test plans into checks for hardware teams.
-- **Simulation automation:** automated CST Studio runs that optimize resonator geometry, and a Poisson Superfish solver exposed over MCP for agent-driven magnet design.
+- **ATLAS:** the company's AI engineering knowledge platform. Hybrid retrieval over the engineering corpus, a Deep Agents harness on Claude in AWS GovCloud, and an MCP server that connects it to Claude Code and Claude Desktop.
+- **CADI:** an agentic CAD workbench (1,700+ tests) that turns drawings and specs into verified parametric CAD. It built 225 of 228 parts of a 259-component assembly.
+- **Simulation automation:** CST Studio and Poisson Superfish wrapped in agent planners, MCP servers and a Slurm cluster. A 280-run optimization saved about two engineer-weeks.
 - **Earlier, at Northrop Grumman:** LLM and RAG tools that won an internal hackathon, plus requirements and MBSE on Sentinel.
 
 ## Also
